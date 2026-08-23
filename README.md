@@ -5,7 +5,7 @@ held seats release themselves if checkout is abandoned, sold-out shows have a wa
 hands cancelled seats to the next person automatically, and every confirmed booking emails a
 QR-code ticket.
 
-**Live demo:** _Deployment URL pending — connect this repository to Vercel and add the production URL here._
+**Live demo:** [https://ticket-booking-system-steel-seven.vercel.app/](https://ticket-booking-system-steel-seven.vercel.app/)
 
 **Submission package:** [download the complete source as ZIP](https://github.com/SatarupaMishra25/event-ticket-booking-app/archive/refs/heads/main.zip) · [submission checklist](./SUBMISSION.md) · [system design (under 800 words)](./SYSTEM_DESIGN.md)
 
@@ -513,7 +513,7 @@ Full detail in [CRON.md](./CRON.md).
 - **Complete source ZIP:** use the permanent [GitHub archive link](https://github.com/SatarupaMishra25/event-ticket-booking-app/archive/refs/heads/main.zip). It always packages the latest committed `main` branch without dependencies or secrets.
 - **README documentation:** this file contains setup, environment variables, API reference, database model, and the detailed hold/concurrency/waitlist explanation.
 - **System design:** [`SYSTEM_DESIGN.md`](./SYSTEM_DESIGN.md) is the standalone write-up capped at 800 words.
-- **Hosted URL:** after importing the repository into Vercel and configuring the environment, replace the live-demo placeholder at the top of this file.
+- **Hosted URL:** [production deployment](https://ticket-booking-system-steel-seven.vercel.app/) on Vercel.
 
 See [`SUBMISSION.md`](./SUBMISSION.md) for the final evaluator checklist and verification commands.
 

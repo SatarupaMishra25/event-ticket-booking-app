@@ -8,7 +8,7 @@
 | Database schema and explanation | Ready | [`prisma/schema.prisma`](./prisma/schema.prisma) and [`README.md` — Database schema](./README.md#database-schema) |
 | Seat hold, waitlist, and concurrency explanation | Ready | [`SYSTEM_DESIGN.md`](./SYSTEM_DESIGN.md) |
 | System design write-up (800 words maximum) | Ready | [`SYSTEM_DESIGN.md`](./SYSTEM_DESIGN.md) |
-| Hosted application URL | Deployment required | Connect the GitHub repository to Vercel, configure `.env.example` values, and place the resulting production URL in `README.md`. |
+| Hosted application URL | Ready | [Open the production deployment](https://ticket-booking-system-steel-seven.vercel.app/) |
 
 ## Evaluation Evidence
 
@@ -20,8 +20,7 @@
 
 ## Before Submission
 
-1. Deploy the latest `main` branch.
-2. Replace the live-demo placeholder in `README.md` with the production URL.
-3. Run the three relevant verification commands shown above.
-4. Download the source ZIP from the link in this document and submit it with the hosted URL and system-design write-up.
+1. Confirm Vercel is deploying the latest `main` branch.
+2. Run the three relevant verification commands shown above.
+3. Download the source ZIP from the link in this document and submit it with the hosted URL and system-design write-up.
 
